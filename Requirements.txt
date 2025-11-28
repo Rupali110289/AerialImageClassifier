@@ -1,0 +1,8 @@
+streamlit
+tensorflow==2.11.0
+pillow
+numpy
+opencv-python-headless
+matplotlib
+scikit-learn
+ultralytics   # only if you need YOLO functionality in the app
